@@ -7,9 +7,9 @@
 ## Social Media
 ### YouTube :tv:
 * [ExcelIsFun](https://www.youtube.com/user/ExcelIsFun/) - Over 3000 Excel How To Videos from Beginner to Advanced, including downloadable Excel files to practice and pdf notes to summarize concepts.
-* [MrExcel.com](https://www.youtube.com/user/bjele123/) - Learn a new Excel tip every weekday from MrExcel. 
-* [TeachExcel](https://www.youtube.com/user/ExcelisHell/) - Excel help and tutorial videos. 
-* [Excel Campus - Jon](https://www.youtube.com/user/ExcelCampus/) - Excel Campus is here to help you learn Excel and save you time with your everyday tasks. 
+* [MrExcel.com](https://www.youtube.com/user/bjele123/) - Learn a new Excel tip every weekday from MrExcel.
+* [TeachExcel](https://www.youtube.com/user/ExcelisHell/) - Excel help and tutorial videos.
+* [Excel Campus - Jon](https://www.youtube.com/user/ExcelCampus/) - Excel Campus is here to help you learn Excel and save you time with your everyday tasks.
 * [I didn’t know Excel could do THAT](https://www.youtube.com/watch?v=l7tvMoGrWKw) - Bob Umlas
 * Kevin Stratvert
   - [Excel Tutorial for Beginners](https://www.youtube.com/watch?v=LgXzzu68j7M) ~20min
@@ -65,7 +65,7 @@
 ## Charts
 * [Panel Charts in Excel](https://www.youtube.com/watch?v=QqHQOYJCXTM) - Jon Peltier | Microsoft Reactor
 * [A classification of chart types](https://excelcharts.com/classification-chart-types/) - Jorge Camoes
-* [Flow Chart Shows You What Chart to Use](https://flowingdata.com/2009/01/15/flow-chart-shows-you-what-chart-to-use/) - Andrew Abela 
+* [Flow Chart Shows You What Chart to Use](https://flowingdata.com/2009/01/15/flow-chart-shows-you-what-chart-to-use/) - Andrew Abela
 * [Choosing a good chart](https://extremepresentation.typepad.com/blog/2006/09/choosing_a_good.html) ⭐ - extremepresentation.typepad.com
 * [Step-by-step guide to build a bullet chart in Excel](https://corporatefinanceinstitute.com/resources/financial-modeling/bullet-chart-guide/) - corporatefinanceinstitute.com
 * [Anatomy of an Excel chart 2016](https://exceljet.net/videos/anatomy-of-an-excel-chart-2016) - exceljet.net
@@ -73,11 +73,11 @@
 
 ## Slicers
 * [How to use Excel Slicers like a PRO: Basics + 5 Advanced Tricks 📺 ~5min](https://www.youtube.com/watch?v=ZZ-UGMztoqo) - Chandoo
-  
+
 ## Dashboard
 * [Create and share a Dashboard with Excel and Microsoft Groups](https://support.microsoft.com/en-us/office/create-and-share-a-dashboard-with-excel-and-microsoft-groups-ad92a34d-38d0-4fdd-b8b1-58379aae746e) ⭐
 * [Interactive Excel Web App Dashboard 📺](https://www.youtube.com/watch?v=ciU9wHtX-EM) - MrExcel.com
-  
+
 -----
 ## Advanced Analytics
 ### Statistics and Data Analytics
@@ -161,10 +161,11 @@ Power View is an interactive data exploration, visualization, and presentation e
 
 ## Misc
 * [Excel 2016 and 2019 cheat sheet](https://www.computerworld.com/article/3193992/excel-2016-and-2019-cheat-sheet.html) - Get to know the key features in Microsoft Excel 2016 and Excel 2019 for Windows.
-* [Create a form with Microsoft Forms](https://support.office.com/en-us/article/create-a-form-with-microsoft-forms-4ffb64cc-7d5d-402f-b82e-b1d49418fd9d) 
+* [Create a form with Microsoft Forms](https://support.office.com/en-us/article/create-a-form-with-microsoft-forms-4ffb64cc-7d5d-402f-b82e-b1d49418fd9d)
 * [Excel Templates](https://www.excel-skills.com/excel_business_templates.php?sesreq=5769990201912112228&ctime=1576165811) - Excel-Skills.com
 * [How to Insert a Symbol in Excel](https://www.vertex42.com/blog/help/excel-help/using-unicode-character-symbols-in-excel.html)
    * [Huge List of Unicode Symbols](https://www.vertex42.com/ExcelTips/unicode-symbols.html)
+* [TableCrisp](https://tablecrisp.com/html-to-excel) - Free local browser HTML/Markdown/CSV-to-Excel (.xlsx) converter and [MIT fixture suite](https://github.com/pavelbelov92/tablecrisp-table-fixtures) with automatic @ Text protection against 7.20E+18 and leading-zero loss.
 
 ### Performance
 * [Improving calculation performance](https://docs.microsoft.com/en-us/office/vba/excel/concepts/excel-performance/excel-improving-calculation-performance)
@@ -185,7 +186,7 @@ Power View is an interactive data exploration, visualization, and presentation e
 -----
 ## Excel Esports
 * [Excel Esports](https://excel-esports.com/) - excel-esports.com | Microsoft Excel World Championship
-  
+
 -----
 
 ## Data Mining Model (Excel)
@@ -203,4 +204,3 @@ Power View is an interactive data exploration, visualization, and presentation e
 [Archived Excel Repository](https://github.com/NajiElKotob/AwesomeMSO/tree/master/Excel) - Awesome MSO
 
 -----
-
